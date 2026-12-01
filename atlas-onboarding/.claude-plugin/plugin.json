@@ -1,0 +1,11 @@
+{
+  "name": "atlas-onboarding",
+  "version": "1.1.2",
+  "description": "Kickoff prep, onboarding plans, success criteria definition, milestone tracking, blocker reviews, time-to-value analysis, and handoff documentation for onboarding teams and implementation managers in B2B SaaS.",
+  "author": {
+    "name": "SuccessCOACHING"
+  },
+  "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-onboarding",
+  "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+  "license": "LicenseRef-CSAtlas-Plugin-License"
+}

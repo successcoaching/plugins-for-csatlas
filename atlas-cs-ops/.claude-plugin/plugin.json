@@ -1,0 +1,11 @@
+{
+  "name": "atlas-cs-ops",
+  "version": "1.2.5",
+  "description": "Portfolio health analysis, segmentation modeling, capacity planning, playbook auditing, data quality checks, and metric dashboards for Customer Success Operations teams managing B2B SaaS portfolios.",
+  "author": {
+    "name": "SuccessCOACHING"
+  },
+  "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-cs-ops",
+  "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+  "license": "LicenseRef-CSAtlas-Plugin-License"
+}

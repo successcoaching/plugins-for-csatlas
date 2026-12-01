@@ -1,0 +1,221 @@
+{
+  "name": "plugins-for-csatlas",
+  "description": "Claude for CSAtlas: role plugins for B2B SaaS Customer Success teams. Each skill is served by the CSAtlas connector.",
+  "owner": {
+    "name": "SuccessCOACHING"
+  },
+  "plugins": [
+    {
+      "name": "atlas-csm",
+      "source": "./atlas-csm",
+      "description": "Runs account research, call prep, QBRs, success plans, health score reviews, risk flags, TARO play recommendations, and renewal readiness checks for Customer Success Managers working B2B SaaS accounts.",
+      "version": "1.2.5",
+      "author": {
+        "name": "SuccessCOACHING"
+      },
+      "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-csm",
+      "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+      "license": "LicenseRef-CSAtlas-Plugin-License",
+      "category": "customer-success",
+      "keywords": [
+        "csm",
+        "customer-success",
+        "qbr",
+        "account-research",
+        "health-score",
+        "taro",
+        "saas"
+      ]
+    },
+    {
+      "name": "atlas-cs-ops",
+      "source": "./atlas-cs-ops",
+      "description": "Portfolio health analysis, segmentation modeling, capacity planning, playbook auditing, data quality checks, and metric dashboards for Customer Success Operations teams managing B2B SaaS portfolios.",
+      "version": "1.2.5",
+      "author": {
+        "name": "SuccessCOACHING"
+      },
+      "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-cs-ops",
+      "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+      "license": "LicenseRef-CSAtlas-Plugin-License",
+      "category": "customer-success-operations",
+      "keywords": [
+        "cs-ops",
+        "portfolio-health",
+        "segmentation",
+        "capacity-planning",
+        "playbook-audit",
+        "saas"
+      ]
+    },
+    {
+      "name": "atlas-renewals",
+      "source": "./atlas-renewals",
+      "description": "Renewal forecasting, churn risk assessment, expansion signal detection, negotiation prep, price increase planning, and executive renewal summaries for renewals managers and AMs owning GRR and NRR.",
+      "version": "1.1.4",
+      "author": {
+        "name": "SuccessCOACHING"
+      },
+      "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-renewals",
+      "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+      "license": "LicenseRef-CSAtlas-Plugin-License",
+      "category": "renewals",
+      "keywords": [
+        "renewals",
+        "churn-risk",
+        "grr",
+        "nrr",
+        "expansion",
+        "forecasting",
+        "saas"
+      ]
+    },
+    {
+      "name": "atlas-onboarding",
+      "source": "./atlas-onboarding",
+      "description": "Kickoff prep, onboarding plans, success criteria definition, milestone tracking, blocker reviews, time-to-value analysis, and handoff documentation for onboarding teams and implementation managers in B2B SaaS.",
+      "version": "1.1.2",
+      "author": {
+        "name": "SuccessCOACHING"
+      },
+      "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-onboarding",
+      "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+      "license": "LicenseRef-CSAtlas-Plugin-License",
+      "category": "onboarding",
+      "keywords": [
+        "onboarding",
+        "implementation",
+        "time-to-value",
+        "kickoff",
+        "success-criteria",
+        "saas"
+      ]
+    },
+    {
+      "name": "atlas-rev-ops",
+      "source": "./atlas-rev-ops",
+      "description": "Forecast intelligence, pipeline health, annual planning, CRM data quality, revenue continuity, and deal desk governance for RevOps leads, CROs, and CS Ops owning revenue operations.",
+      "version": "1.3.4",
+      "author": {
+        "name": "SuccessCOACHING"
+      },
+      "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-rev-ops",
+      "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+      "license": "LicenseRef-CSAtlas-Plugin-License",
+      "category": "revenue-operations",
+      "keywords": [
+        "rev-ops",
+        "forecasting",
+        "pipeline-health",
+        "annual-planning",
+        "deal-desk",
+        "saas"
+      ]
+    },
+    {
+      "name": "atlas-auq-resilience",
+      "source": "./atlas-auq-resilience",
+      "description": "Resilience layer for AskUserQuestion (AUQ). In Claude Code, hooks enforce single-question-per-call, detect render failures, and inject a T2 prose fallback. In Cowork (no hooks), ships the /auq command (force-prose, status, reset); the T1/T2/T3 protocol is enforced via each plugin's CLAUDE.md behavioral rules.",
+      "version": "1.1.2",
+      "author": {
+        "name": "SuccessCOACHING"
+      },
+      "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-auq-resilience",
+      "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+      "license": "LicenseRef-CSAtlas-Plugin-License",
+      "category": "infrastructure",
+      "keywords": [
+        "auq",
+        "hooks",
+        "resilience",
+        "fallback",
+        "ask-user-input"
+      ]
+    },
+    {
+      "name": "atlas-handoff",
+      "source": "./atlas-handoff",
+      "description": "Stage 0 Sales-to-CS Handoff \u2014 validates incoming accounts, generates internal meeting materials, builds customer-facing kickoff packages, and runs the Gate 0 quality assessment before advancing an account to Stage 1 Onboarding.",
+      "version": "1.0.3",
+      "author": {
+        "name": "SuccessCOACHING"
+      },
+      "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-handoff",
+      "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+      "license": "LicenseRef-CSAtlas-Plugin-License",
+      "category": "customer-success",
+      "keywords": [
+        "handoff",
+        "sales-to-cs",
+        "stage-0",
+        "kickoff",
+        "gate-0",
+        "onboarding",
+        "saas"
+      ]
+    },
+    {
+      "name": "atlas-vbs",
+      "source": "./atlas-vbs",
+      "description": "Value-Based Selling craft for AEs, SEs, and quota-carrying CSMs: Three Whys discovery, outcome qualification, keepability gate, call prep, stakeholder influence, value narrative, negotiation prep, objection reframing. Deal stratum of Claude for VBS \u2014 outcome-aligned, survivable sales.",
+      "version": "0.4.5",
+      "author": {
+        "name": "SuccessCOACHING"
+      },
+      "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-vbs",
+      "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+      "license": "LicenseRef-CSAtlas-Plugin-License",
+      "category": "sales",
+      "keywords": [
+        "value-based-selling",
+        "discovery",
+        "qualification",
+        "negotiation",
+        "stakeholder",
+        "ae",
+        "se",
+        "saas"
+      ]
+    },
+    {
+      "name": "atlas-vfa",
+      "source": "./atlas-vfa",
+      "description": "Value-First Acquisition for revenue leaders, GTM strategists, and RevOps: PMF existence proof, ICP eligibility, ICVP value-fit gating, and drift monitoring. The system stratum of the Claude for Value-Based Selling add-on. Answers 'who should want to buy?' with gates trained on realized-value evidence, not reachability.",
+      "version": "0.3.5",
+      "author": {
+        "name": "SuccessCOACHING"
+      },
+      "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-vfa",
+      "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+      "license": "LicenseRef-CSAtlas-Plugin-License",
+      "category": "revenue-operations",
+      "keywords": [
+        "value-first-acquisition",
+        "icp",
+        "pmf",
+        "icvp",
+        "revops",
+        "gtm",
+        "saas"
+      ]
+    },
+    {
+      "name": "atlas-outcome-catalog",
+      "source": "./atlas-outcome-catalog",
+      "description": "Builds and maintains an Outcome Catalog for a SaaS product: gathers product capabilities from public sources, translates them into customer outcomes, scores the evidence behind each claim, and writes catalog entries.",
+      "version": "0.1.0",
+      "author": {
+        "name": "SuccessCOACHING"
+      },
+      "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-outcome-catalog",
+      "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+      "license": "LicenseRef-CSAtlas-Plugin-License",
+      "category": "customer-success",
+      "keywords": [
+        "customer-success",
+        "outcomes",
+        "saas"
+      ]
+    }
+  ]
+}

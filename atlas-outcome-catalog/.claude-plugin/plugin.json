@@ -1,0 +1,11 @@
+{
+  "name": "atlas-outcome-catalog",
+  "version": "0.1.0",
+  "description": "Builds and maintains an Outcome Catalog for a SaaS product: gathers product capabilities from public sources, translates them into customer outcomes, scores the evidence behind each claim, and writes catalog entries.",
+  "author": {
+    "name": "SuccessCOACHING"
+  },
+  "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-outcome-catalog",
+  "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+  "license": "LicenseRef-CSAtlas-Plugin-License"
+}

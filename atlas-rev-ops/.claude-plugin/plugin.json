@@ -1,0 +1,11 @@
+{
+  "name": "atlas-rev-ops",
+  "version": "1.3.4",
+  "description": "Forecast intelligence, pipeline health, annual planning, CRM data quality, revenue continuity, and deal desk governance for RevOps leads, CROs, and CS Ops owning revenue operations.",
+  "author": {
+    "name": "SuccessCOACHING"
+  },
+  "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-rev-ops",
+  "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+  "license": "LicenseRef-CSAtlas-Plugin-License"
+}

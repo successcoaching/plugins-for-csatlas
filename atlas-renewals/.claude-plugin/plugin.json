@@ -1,0 +1,11 @@
+{
+  "name": "atlas-renewals",
+  "version": "1.1.4",
+  "description": "Renewal forecasting, churn risk assessment, expansion signal detection, negotiation prep, price increase planning, and executive renewal summaries for renewals managers and AMs owning GRR and NRR.",
+  "author": {
+    "name": "SuccessCOACHING"
+  },
+  "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-renewals",
+  "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+  "license": "LicenseRef-CSAtlas-Plugin-License"
+}
