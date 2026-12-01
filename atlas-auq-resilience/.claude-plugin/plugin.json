@@ -1,7 +1,7 @@
 {
   "name": "atlas-auq-resilience",
   "version": "1.1.2",
-  "description": "Resilience layer for AskUserQuestion (AUQ). In Claude Code, hooks enforce single-question-per-call, detect render failures, and inject a T2 prose fallback. In Cowork (no hooks), ships the /auq command (force-prose, status, reset); the T1/T2/T3 protocol is enforced via each plugin's CLAUDE.md behavioral rules.",
+  "description": "Resilience layer for AskUserQuestion (AUQ) in Claude Code: hooks keep each call to one question, detect when a question fails to render, and add a prose fallback the user can answer by letter.",
   "author": {
     "name": "SuccessCOACHING"
   },

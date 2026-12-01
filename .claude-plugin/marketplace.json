@@ -8,7 +8,7 @@
     {
       "name": "atlas-csm",
       "source": "./atlas-csm",
-      "description": "Runs account research, call prep, QBRs, success plans, health score reviews, risk flags, TARO play recommendations, and renewal readiness checks for Customer Success Managers working B2B SaaS accounts.",
+      "description": "Runs account research, call prep, QBRs, success plans, health score reviews, risk flags and renewal readiness checks for Customer Success Managers working B2B SaaS accounts.",
       "version": "1.2.5",
       "author": {
         "name": "SuccessCOACHING"
@@ -23,7 +23,6 @@
         "qbr",
         "account-research",
         "health-score",
-        "taro",
         "saas"
       ]
     },
@@ -115,7 +114,7 @@
     {
       "name": "atlas-auq-resilience",
       "source": "./atlas-auq-resilience",
-      "description": "Resilience layer for AskUserQuestion (AUQ). In Claude Code, hooks enforce single-question-per-call, detect render failures, and inject a T2 prose fallback. In Cowork (no hooks), ships the /auq command (force-prose, status, reset); the T1/T2/T3 protocol is enforced via each plugin's CLAUDE.md behavioral rules.",
+      "description": "Resilience layer for AskUserQuestion (AUQ) in Claude Code: hooks keep each call to one question, detect when a question fails to render, and add a prose fallback the user can answer by letter.",
       "version": "1.1.2",
       "author": {
         "name": "SuccessCOACHING"
@@ -157,7 +156,7 @@
     {
       "name": "atlas-vbs",
       "source": "./atlas-vbs",
-      "description": "Value-Based Selling craft for AEs, SEs, and quota-carrying CSMs: Three Whys discovery, outcome qualification, keepability gate, call prep, stakeholder influence, value narrative, negotiation prep, objection reframing. Deal stratum of Claude for VBS \u2014 outcome-aligned, survivable sales.",
+      "description": "Value-Based Selling craft for AEs, SEs and quota-carrying CSMs: Three Whys discovery, outcome qualification, the keepability gate, call prep, stakeholder influence, value narrative, negotiation prep and objection reframing, aimed at outcome-aligned sales that last.",
       "version": "0.4.5",
       "author": {
         "name": "SuccessCOACHING"
@@ -180,7 +179,7 @@
     {
       "name": "atlas-vfa",
       "source": "./atlas-vfa",
-      "description": "Value-First Acquisition for revenue leaders, GTM strategists, and RevOps: PMF existence proof, ICP eligibility, ICVP value-fit gating, and drift monitoring. The system stratum of the Claude for Value-Based Selling add-on. Answers 'who should want to buy?' with gates trained on realized-value evidence, not reachability.",
+      "description": "Value-First Acquisition for revenue leaders, GTM strategists and RevOps: PMF existence proof, ICP eligibility, ICVP value-fit gating and drift monitoring. Answers 'who should want to buy?' with gates trained on realized-value evidence, not reachability.",
       "version": "0.3.5",
       "author": {
         "name": "SuccessCOACHING"

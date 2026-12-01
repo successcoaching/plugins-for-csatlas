@@ -1,7 +1,7 @@
 {
   "name": "atlas-csm",
   "version": "1.2.5",
-  "description": "Runs account research, call prep, QBRs, success plans, health score reviews, risk flags, TARO play recommendations, and renewal readiness checks for Customer Success Managers working B2B SaaS accounts.",
+  "description": "Runs account research, call prep, QBRs, success plans, health score reviews, risk flags and renewal readiness checks for Customer Success Managers working B2B SaaS accounts.",
   "author": {
     "name": "SuccessCOACHING"
   },
