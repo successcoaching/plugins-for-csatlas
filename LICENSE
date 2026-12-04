@@ -1,0 +1,124 @@
+CSAtlas Plugin License
+Version 1.0, effective November 30, 2026
+Canonical text: https://csatlas.ai/plugin-license
+
+Copyright (c) 2026 Antwoord42, LLC dba SuccessCOACHING. All rights reserved.
+
+1. Definitions
+"SuccessCOACHING" means Antwoord42, LLC dba SuccessCOACHING.
+"Plugins" means the files in the CSAtlas plugins repository
+(github.com/successcoaching/plugins-for-csatlas), including manifests,
+marketplace files, skill files, commands, hooks, scripts and
+documentation, except third-party components under section 7.
+"Terms" means the CSAtlas Terms of Service at https://csatlas.ai/terms.
+"Account" means a CSAtlas account in good standing on a plan that
+includes agent access, as the Terms define plan access.
+"CSAtlas Materials" has the meaning given in section 9 of the Terms.
+"You" means any person or organization that views, forks, installs or
+uses the Plugins. "Licensee" means You while You hold an Account, with
+Your employees and contractors acting for You.
+"Competing Product" means a product or service, offered to others or
+used internally, that provides customer success or revenue guidance,
+playbooks, skills or agent workflows as a substitute for all or part of
+CSAtlas.
+By installing, running or copying the Plugins, other than viewing or
+forking them on GitHub, You accept this license.
+
+2. License grant
+Conditioned on Your being a Licensee and following this license,
+SuccessCOACHING grants You a limited, non-exclusive, non-transferable,
+non-sublicensable license, while Your Account lasts, to install, run
+and reproduce the Plugins as needed to use them only with CSAtlas, for
+Your internal business. Any copy, change or distribution outside this
+scope is not licensed.
+
+3. Everyone else
+If You do not hold an Account, this license grants You no rights. The
+GitHub Terms of Service let GitHub users view and fork the CSAtlas
+plugins repository (github.com/successcoaching/plugins-for-csatlas) on
+GitHub. A fork gives no right to install, run, modify or distribute
+the Plugins.
+
+4. Restrictions
+Except as section 2 or applicable law allows, You may not:
+  a. modify, adapt or translate the Plugins, or copy them beyond
+     section 2;
+  b. distribute, sublicense, sell, rent, lend or publish the Plugins or
+     any copy, except a fork held on GitHub as its Terms of Service
+     require;
+  c. copy or extract the Plugins' code or CSAtlas Materials into a
+     Competing Product. This does not restrict ideas or general skills
+     You learn from the Plugins. Using output in Your own work as the
+     Terms allow is not a breach of this section;
+  d. reverse engineer the Plugins or CSAtlas, except to the extent
+     applicable law permits it despite this limit;
+  e. remove or change any copyright, license or trademark notice;
+  f. copy, store or redistribute CSAtlas Materials, except as the Terms
+     allow.
+
+5. No other rights
+No patent license and no implied license is granted. SuccessCOACHING
+keeps all rights not expressly granted and may license the Plugins to
+others. Nothing here limits fair use or other rights that law gives You
+and that cannot be waived.
+
+6. Trademarks
+"CSAtlas", "CSAtlas Agent" and "SuccessCOACHING" are trademarks of
+Antwoord42, LLC. This license grants no trademark rights. Claude is a
+trademark of Anthropic, PBC. The Plugins are CSAtlas plugins for
+Claude; Anthropic does not sponsor or endorse them.
+
+7. Third-party components
+Files listed in THIRD-PARTY-NOTICES, or marked with their own license
+header, are under their own licenses, which control for those files.
+
+8. NO WARRANTY
+TO THE EXTENT THE LAW ALLOWS, THE PLUGINS ARE PROVIDED "AS IS" AND "AS
+AVAILABLE", WITHOUT WARRANTY OF ANY KIND, INCLUDING MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. THE PLUGINS
+INCLUDE HOOKS AND SCRIPTS THAT RUN ON YOUR COMPUTER; YOU RUN THEM AT
+YOUR OWN RISK.
+
+9. LIMITATION OF LIABILITY
+TO THE EXTENT THE LAW ALLOWS, SUCCESSCOACHING IS NOT LIABLE FOR ANY
+INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR
+LOST PROFITS OR DATA, ARISING FROM THE PLUGINS. ITS TOTAL LIABILITY
+ARISING FROM THE PLUGINS IS LIMITED TO THE GREATER OF THE AMOUNT YOU
+PAID SUCCESSCOACHING IN THE 12 MONTHS BEFORE THE CLAIM AND US$100. THIS CAP AND THE CAP IN THE TERMS ARE NOT CUMULATIVE.
+
+10. Ending this license
+This license ends when Your Account ends. If You breach it,
+SuccessCOACHING may send written notice; if You cure the breach within
+30 days, Your license continues. During the cure period, the license
+continues except for the conduct described in the notice. A second
+breach, or any wilful breach of section 4(b) or 4(c), ends it at once
+without a cure period. When it ends, stop using the Plugins and delete
+Your copies. Sections 1, 4 to 9, and 11 to 13, and Your duty to stop
+use and delete copies, survive.
+
+11. Governing terms and precedence
+California law governs this license. For Licensees, sections 14
+(Governing Law and Jurisdiction) and 15 (Dispute Resolution and
+Arbitration) of the Terms apply. For everyone else, the state and
+federal courts in California have exclusive jurisdiction. Order of
+precedence: (1) a signed Order Form or Master Services Agreement, as
+section 13b of the Terms provides; (2) this license, for the Plugins,
+including sections 8 and 9; (3) the Terms, for everything else.
+
+12. Feedback and contributions
+SuccessCOACHING does not accept code contributions. If You send
+feedback, issue reports, suggestions or code, You grant SuccessCOACHING
+a non-exclusive, perpetual, irrevocable, worldwide, royalty-free
+license to use, copy, modify, distribute and sublicense them for any
+purpose, and You confirm You have the right to grant it. This does not
+cover Your content, Your output or personal data, which the Terms and
+Privacy Policy govern.
+
+13. Changes
+SuccessCOACHING may publish new versions of this license at the
+canonical URL. For Licensees, a new version applies only when they
+accept updated Terms that name it, as section 13 of the Terms provides.
+For everyone else, it applies when published. It does not affect claims
+that arose earlier. Past versions stay at the canonical URL.
+
+Questions: support@successcoaching.co
