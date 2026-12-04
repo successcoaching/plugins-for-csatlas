@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "csatlas": {
+      "type": "http",
+      "url": "https://mcp.csatlas.app/api/mcp"
+    }
+  }
+}

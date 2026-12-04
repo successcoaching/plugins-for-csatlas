@@ -1,0 +1,11 @@
+{
+  "name": "atlas-vbs",
+  "version": "0.4.5",
+  "description": "Value-Based Selling craft for AEs, SEs and quota-carrying CSMs: Three Whys discovery, outcome qualification, the keepability gate, call prep, stakeholder influence, value narrative, negotiation prep and objection reframing, aimed at outcome-aligned sales that last.",
+  "author": {
+    "name": "SuccessCOACHING"
+  },
+  "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-vbs",
+  "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+  "license": "LicenseRef-CSAtlas-Plugin-License"
+}

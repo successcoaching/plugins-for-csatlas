@@ -1,0 +1,11 @@
+{
+  "name": "atlas-vfa",
+  "version": "0.3.5",
+  "description": "Value-First Acquisition for revenue leaders, GTM strategists and RevOps: PMF existence proof, ICP eligibility, ICVP value-fit gating and drift monitoring. Answers 'who should want to buy?' with gates trained on realized-value evidence, not reachability.",
+  "author": {
+    "name": "SuccessCOACHING"
+  },
+  "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-vfa",
+  "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+  "license": "LicenseRef-CSAtlas-Plugin-License"
+}

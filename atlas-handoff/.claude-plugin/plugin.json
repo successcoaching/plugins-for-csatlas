@@ -1,0 +1,11 @@
+{
+  "name": "atlas-handoff",
+  "version": "1.0.3",
+  "description": "Stage 0 Sales-to-CS Handoff \u2014 validates incoming accounts, generates internal meeting materials, builds customer-facing kickoff packages, and runs the Gate 0 quality assessment before advancing an account to Stage 1 Onboarding.",
+  "author": {
+    "name": "SuccessCOACHING"
+  },
+  "homepage": "https://github.com/successcoaching/plugins-for-csatlas/tree/main/atlas-handoff",
+  "repository": "https://github.com/successcoaching/plugins-for-csatlas",
+  "license": "LicenseRef-CSAtlas-Plugin-License"
+}
